@@ -9,7 +9,14 @@ sudo apt-get install gradle
 sudo apt-get install xterm
 ```
 
+
 Java 
+
+```
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
 
 ```
 echo $JAVA_HOME
