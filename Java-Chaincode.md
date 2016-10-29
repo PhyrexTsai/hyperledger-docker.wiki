@@ -14,19 +14,18 @@ sudo apt-get install gradle
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java8-installer
-```
 
-#### Java env
-
-```
+-- JAVA_HOME env
 echo $JAVA_HOME
 export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
 ```
 
-### Setup xterm
+### Install xterm
 
 ```
 sudo apt-get install xterm
+
+-- TERM env
 echo $TERM
 export TERM=xterm
 ```
