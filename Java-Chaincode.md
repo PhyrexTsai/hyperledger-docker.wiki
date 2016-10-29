@@ -30,3 +30,16 @@ echo $TERM
 export TERM=xterm
 ```
 
+### Compile shim java
+
+```
+cd /opt/gopath/src/github.com/hyperledger/fabric/core/chaincode/shim/java
+gradle build
+```
+
+### mvn 
+
+```
+cd /opt/gopath/src/github.com/hyperledger/fabric/examples/chaincode/java/SimpleSample
+mvn clean compile
+```
