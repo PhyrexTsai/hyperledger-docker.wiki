@@ -1,6 +1,24 @@
-## Install gradle
+## Run Java Chaincode
+
+Install 
 
 ```
-apt-get update
-apt-get install gradle
+sudo apt-get update
+sudo apt-get install gradle
+sudo apt-get install xterm
 ```
+
+Java 
+
+```
+echo $JAVA_HOME
+export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64/jre
+```
+
+xterm
+
+```
+echo $TERM
+export TERM=xterm
+```
+
