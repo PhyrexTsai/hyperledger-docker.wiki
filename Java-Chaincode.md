@@ -20,7 +20,7 @@ sudo apt-get install oracle-java8-installer
 
 ```
 echo $JAVA_HOME
-export JAVA_HOME=/usr/lib/jvm/java-7-openjdk-amd64/jre
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle/jre
 ```
 
 xterm
