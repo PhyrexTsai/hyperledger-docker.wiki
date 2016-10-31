@@ -45,3 +45,24 @@ mvn clean compile
 gradle -b build.gradle build
 gradle -b build.gradle run
 ```
+
+### Example
+
+Example on : `/opt/gopath/src/github.com/hyperledger/fabric/examples/chaincode/java/Example`
+
+```
+-- init with empty "args"
+peer chaincode deploy -u jim -; java -n hello -c '{"Function":"init","Args":[]}'
+
+-- invoke with "function" and "parameters"
+peer chaincode invoke -u jim -n hello -c '{"Function":"put","Args":["hey","me"]}'
+
+-- invoke with default print 
+peer chaincode invoke -u jim -l java -n hello -c '{"Function":"hello","Args":[""]}'
+
+-- query with "parameter"
+peer chaincode query -u jim -l java -n hello -c '{"Function":"put","Args":["Me"]}'
+
+-- query with "function" and "parameter"
+peer chaincode query -u jim -n hello -c '{"Function":"put","Args":["hey"]}'
+```
