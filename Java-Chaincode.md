@@ -42,8 +42,15 @@ gradle build
 ```
 cd /opt/gopath/src/github.com/hyperledger/fabric/examples/chaincode/java/SimpleSample
 mvn clean compile
+gradle -b build.gradle clean
 gradle -b build.gradle build
 gradle -b build.gradle run
+```
+
+Also can use the default gradle write own chaincode
+
+```
+/opt/gopath/src/github.com/hyperledger/fabric/core/chaincode/shim/java/build.gradle
 ```
 
 ### Example
@@ -66,3 +73,8 @@ peer chaincode query -u jim -l java -n hello -c '{"Function":"put","Args":["Me"]
 -- query with "function" and "parameter"
 peer chaincode query -u jim -n hello -c '{"Function":"put","Args":["hey"]}'
 ```
+
+### Reference
+https://hyperledger-fabric.readthedocs.io/en/latest/Setup/JAVAChaincode/
+
+
