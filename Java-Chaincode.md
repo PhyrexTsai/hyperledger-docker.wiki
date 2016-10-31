@@ -60,7 +60,7 @@ Also can use the default gradle write own chaincode
 
 ```
 peer network login jim
-
+6avZQLwcUe9b
 ``` 
 
 ```
