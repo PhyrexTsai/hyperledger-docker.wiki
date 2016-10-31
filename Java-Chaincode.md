@@ -55,7 +55,13 @@ Also can use the default gradle write own chaincode
 
 ### Example
 
-Example on : `/opt/gopath/src/github.com/hyperledger/fabric/examples/chaincode/java/Example`
+- Example on : `/opt/gopath/src/github.com/hyperledger/fabric/examples/chaincode/java/Example`
+- If run with `membersev`, need to login with user
+
+```
+peer network login jim
+
+``` 
 
 ```
 -- init with empty "args"
